@@ -1,16 +1,44 @@
-## Hi there 👋
+Olá, eu sou Alisson 👋
 
-<!--
-**Deelira/Deelira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação
+💻 Desenvolvedor Back-end Python
+🚀 Focado em APIs, sistemas web e arquitetura backend
 
-Here are some ideas to get you started:
+Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* Django
+* Flask (Flask-Login, Flask-WTF, Flask-SQLAlchemy)
+* SQLite / PostgreSQL
+* Jinja2, Bootstrap
+* Git e GitHub
+* APIs REST
+
+Projetos em destaque
+
+🔧 Sistema de Gestão de Oficina (Django)
+
+Sistema web desenvolvido com Django para gerenciamento completo de clientes, veículos e ordens de serviço.
+
+* CRUD completo de clientes, veículos e serviços
+* Controle de ordens de serviço
+* Uso do Django ORM para persistência de dados
+* Estrutura baseada no padrão MVT
+* Interface administrativa com Django Admin
+
+⸻
+
+🛒 SL Presentes — E-commerce (Flask)
+
+Sistema completo de loja virtual com painel administrativo e fluxo de vendas.
+
+* Arquitetura com Flask + SQLAlchemy (factory + blueprints)
+* Sistema de autenticação com Flask-Login
+* Cadastro e gestão de produtos, usuários e pedidos
+* Carrinho de compras e checkout com pagamento via PIX manual
+* Painel administrativo para controle da loja
+* Estrutura preparada para migração para PostgreSQL
+
+Contato
+
+* Email: alisson.lira.dev@gmail.com
